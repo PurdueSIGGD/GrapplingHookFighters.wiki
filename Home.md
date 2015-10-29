@@ -1,10 +1,15 @@
 Welcome to the GrapplingHookFighters wiki!
 
-Programming todo:
+#Programming todo:
+
 Item holding/pickup system
+
 Weapon firing and aiming
+
 Health and damage system
+
 Menu for player selection
+
 Map design and hazardous elements
 
 
